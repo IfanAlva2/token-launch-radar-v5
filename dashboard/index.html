@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Token Radar v5 ranks pre-token DeFi protocols by implied value from a model fitted to the snapshot's own live-token protocols and tested held-out twice, priced against each protocol's five nearest live peers, with launch odds from the peers' record and expected value as a first-class sort. Sortable board, model calculator, side-by-side compare, farm plans and CSV export.">
+<title>Token Radar — pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#board">Skip to the board</a>
+<main id="board" tabindex="-1" aria-busy="true"></main>
+<noscript>
+  <div class="noscript">
+    <h1>Token Radar</h1>
+    <p>Token Radar ranks pre-token protocols by implied value from a frozen DefiLlama snapshot. The model is fitted to the snapshot's live-token protocols by least squares and tested held-out twice, each protocol is priced against its five nearest live peers blended with its category median, and launch odds come from the peers' record. The board is interactive and needs JavaScript: it sorts and filters the ranking, opens a per-protocol detail view with the model, its comparable protocols and a farm plan, compares two protocols side by side, runs a model calculator, and downloads the filtered board as a CSV. Enable JavaScript to explore it.</p>
+  </div>
+</noscript>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
