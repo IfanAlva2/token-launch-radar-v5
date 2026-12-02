@@ -1,6 +1,8 @@
 # token-launch-radar-v5
 
 [![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/IfanAlva2/token-launch-radar-v5/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/IfanAlva2/token-launch-radar-v5/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 A token launch radar, version 5: it reads a frozen DefiLlama snapshot, ranks every pre-token protocol by an implied launch value from a model fitted to the snapshot's own live-token protocols and tested held-out twice, and hands in a static dashboard with launch odds from the peers' record, a costed farm plan for each one, and four points of our own — comparable protocols, category heat, a risk discount via dispersion, and expected value — taken from investment banking, market rotation, risk management and decision theory. Two of the four earned their place held-out; two did not, and the dashboard says so.
 
